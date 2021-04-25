@@ -1,1 +1,2 @@
-Welcome to the profilemanagement wiki! added new text
+# sample text
+Welcome to the profilemanagement wiki!
